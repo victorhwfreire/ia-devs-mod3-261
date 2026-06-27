@@ -1,0 +1,17 @@
+{
+  "name": "ia-para-devs-mod3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repositório de exercícios do Módulo 3 — IA para Devs (CESAR 2026). Base: Claude Code.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app-exemplo/src/index.js",
+    "test": "node --test \"app-exemplo/test/**/*.test.js\"",
+    "test:legado": "node --test \"legado/**/*.test.js\"",
+    "legado": "node legado/demo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

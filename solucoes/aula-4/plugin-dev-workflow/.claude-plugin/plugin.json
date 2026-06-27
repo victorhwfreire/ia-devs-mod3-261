@@ -1,0 +1,9 @@
+{
+  "name": "dev-workflow",
+  "version": "1.0.0",
+  "description": "Workflow agentic do dev: review multiagente, debugging de legado, instruções e hooks de HITL. Projeto integrador do Módulo 3.",
+  "author": {
+    "name": "IA para Devs — CESAR 2026"
+  },
+  "keywords": ["code-review", "debugging", "legacy", "hitl", "workflow"]
+}

@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente / secrets (NUNCA commitar)
+.env
+.env.*
+!.env.example
+
+# Logs e temporários
+*.log
+npm-debug.log*
+coverage/
+.tmp/
+.DS_Store
+Thumbs.db
+
+# Saídas geradas pelos workflows durante as aulas (descomente se não quiser versionar)
+# review-report.md
+# root-cause.md
+# system-map.md
+
+# Config local do Claude Code (mantemos .claude/ versionado; só o local fica de fora)
+.claude/settings.local.json

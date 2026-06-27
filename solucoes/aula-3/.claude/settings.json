@@ -1,0 +1,27 @@
+{
+  "//": "Gabarito de hooks da Aula 3. Copie para .claude/settings.json na raiz do projeto.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash scripts/block-destructive.sh"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash scripts/format.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# Normalização de finais de linha (cross-platform).
+* text=auto
+
+# Shell scripts SEMPRE com LF (senão quebram em Linux/Mac).
+*.sh text eol=lf
+
+# Markdown, JS e JSON como texto.
+*.md  text
+*.js  text
+*.json text

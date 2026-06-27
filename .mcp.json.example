@@ -1,0 +1,19 @@
+{
+  "//": "Exemplo de configuração de MCP servers para a Aula 4. Copie para .mcp.json e ajuste.",
+  "//2": "Os comandos abaixo usam npx; exigem Node instalado. Tokens NUNCA devem ir no arquivo versionado — use variáveis de ambiente.",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+      "//": "Servidor de filesystem com escopo no diretório atual (read-only friendly para o exercício)."
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      },
+      "//": "Lê issues/PRs reais. Token vem do ambiente, não do arquivo. Operações de ESCRITA exigem HITL."
+    }
+  }
+}
